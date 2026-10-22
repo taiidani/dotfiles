@@ -1,0 +1,9 @@
+# You can tell I did NOT get very far with Hyprland.
+[bootstrap.packages]
+"pacman:hyprland" = { version = "latest", state = "absent" }
+"pacman:uwsm" = { version = "latest", state = "absent" }
+"pacman:xdg-desktop-portal-hyprland" = { version = "latest", state = "absent" }
+"pacman:hyprpolkitagent" = { version = "latest", state = "absent" }
+"pacman:hyprpaper" = { version = "latest", state = "absent" }
+"pacman:hyprlauncher" = { version = "latest", state = "absent" }
+"pacman:waybar" = { version = "latest", state = "absent" }

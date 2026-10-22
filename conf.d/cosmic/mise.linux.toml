@@ -1,0 +1,5 @@
+[bootstrap.packages]
+"pacman:cosmic" = "latest"
+
+[dotfiles]
+"~/.config/cosmic/com.system76.CosmicComp" = { source = "com.system76.CosmicComp" }
