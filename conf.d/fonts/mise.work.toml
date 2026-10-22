@@ -1,6 +1,0 @@
-[dotfiles]
-"~/Library/Fonts/Monaspace Argon" = { source = "./fonts/Monaspace Argon" }
-"~/Library/Fonts/Monaspace Krypton" = { source = "./fonts/Monaspace Krypton" }
-"~/Library/Fonts/Monaspace Neon" = { source = "./fonts/Monaspace Neon" }
-"~/Library/Fonts/Monaspace Radon" = { source = "./fonts/Monaspace Radon" }
-"~/Library/Fonts/Monaspace Xenon" = { source = "./fonts/Monaspace Xenon" }
