@@ -1,5 +1,5 @@
 [bootstrap.packages]
-"brew-cask:lm-studio" = "latest"
+"brew-cask:lm-studio" = { version = "latest", state = "absent" }
 
 [dotfiles]
 "~/.zshrc.d/99-lm-studio.zsh" = "99-lm-studio.zsh"
