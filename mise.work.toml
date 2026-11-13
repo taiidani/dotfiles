@@ -18,6 +18,7 @@ zed = "zed"
 "github:hashicorp/roam" = "latest"
 "github:hashicorp/tfcdev" = "latest"
 "go:github.com/hashicorp/tfctl-cli/cmd/tfctl" = "main"
+"github:hashicorp/doormat-cli" = "latest"
 "npm:agent-browser" = "latest"
 "npm:@ibm/bob" = "latest"
 bun = "latest"
@@ -27,9 +28,6 @@ lima = "latest"
 node = "25.6.1"
 ollama = "latest"
 vault = "latest"
-
-[bootstrap.brew.taps]
-"hashicorp/security" = "https://github.com/hashicorp/homebrew-security.git"
 
 [bootstrap.packages]
 "brew-cask:fluidvoice" = "latest"
