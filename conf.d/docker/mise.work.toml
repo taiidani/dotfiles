@@ -5,6 +5,7 @@
 
 [dotfiles]
 "~/.docker/config.json" = "work/config.json"
+"~/.ssh/config/colima" = { line = "Include /Users/rnixon/.colima/ssh_config" }
 
 [tools]
 colima = "latest"
