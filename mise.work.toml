@@ -29,7 +29,7 @@ node = "25.6.1"
 vault = "latest"
 
 [bootstrap.packages]
-"brew-cask:fluidvoice" = "latest"
+"brew-cask:anomalyco/tap/hex" = "latest"
 "brew-cask:openusage" = "latest"
 "brew-cask:tablecruncher" = "latest"
 "brew:poppler" = "latest"
