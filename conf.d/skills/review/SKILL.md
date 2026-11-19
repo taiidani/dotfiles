@@ -11,6 +11,8 @@ If the user provides a hyperlink to a PR, checkout the PR in an ephemeral `jj` w
 Otherwise, it reviews the commits currently checked out (between `main` and current commit) so the user can determine if the code is of high quality.
 Reviews may be on code that is yet to be pushed, or on code from a different author that the user is reviewing before approving.
 
+In a new session, start the name of the session with "Review" followed by a short indicator of the requested review target (e.g. "Review PR #123" or "Review feature branch"). This will help the user distinguish between multiple review sessions.
+
 ## Non-Negotiable Rules
 
 1. **Never push.** Do not run `jj git push`, `git push`, or any variant, under any circumstance —
