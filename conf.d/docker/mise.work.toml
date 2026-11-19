@@ -7,4 +7,5 @@
 "~/.docker/config.json" = "work/config.json"
 
 [tools]
+colima = "latest"
 "github:hashicorp/docker-credential-doormat" = "latest"
