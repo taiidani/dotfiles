@@ -33,6 +33,8 @@ vault = "latest"
 "brew-cask:openusage" = "latest"
 "brew-cask:tablecruncher" = "latest"
 "brew:poppler" = "latest"
+"brew:sshuttle" = "latest"
+"brew-cask:unsloth" = "latest"
 
 # [bootstrap.repos]
 # "~/hashicorp/core-sre-continuous-verification" = { url = "https://github.com/hashicorp/core-sre-continuous-verification.git", adopt = true }
