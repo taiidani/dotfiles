@@ -1,3 +1,5 @@
 [dotfiles]
+"~/.pi/AGENTS.md" = "AGENTS.md"
+"~/.config/zed/AGENTS.md" = "AGENTS.md"
 "~/.agents/skills/mise" = "mise"
 "~/.agents/skills/review" = "review"

@@ -1,5 +1,4 @@
 [dotfiles]
-"~/.config/zed/AGENTS.md" = "AGENTS.md"
 "~/.config/zed/snippets" = "snippets"
 
 # CachyOS Zed is installed under "zeditor". Ensure it's always aliased to "zed"

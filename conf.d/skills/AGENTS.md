@@ -1,6 +1,7 @@
 # Version Control
 
-- Default version control is `jj` (Jujutsu). Fall back to `git` only if the repo does not have a `.jj` directory.
+- Default version control is `jj` (Jujutsu). If a working copy does not have a `.jj` directory, direct the user to initialize it with `jj init`.
+- Never use `git` in any way that would mutate state.
 - Never modify (`jj describe`) or rebase (`jj rebase`) a non-empty commit unless specifically told to. Never push (`jj git push`) unless specifically told to.
 - Always include `--no-pager` in `jj` commands to avoid blocking on interactive prompts.
 
