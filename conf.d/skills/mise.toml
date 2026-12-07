@@ -1,5 +1,9 @@
 [dotfiles]
 "~/.pi/AGENTS.md" = "AGENTS.md"
 "~/.config/zed/AGENTS.md" = "AGENTS.md"
+"~/.agents/skills/finish" = "finish"
 "~/.agents/skills/mise" = "mise"
 "~/.agents/skills/review" = "review"
+"~/.agents/skills/start-bug" = "start-bug"
+"~/.agents/skills/start-feature" = "start-feature"
+"~/.agents/skills/start-research" = "start-research"

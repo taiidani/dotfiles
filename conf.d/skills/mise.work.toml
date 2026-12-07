@@ -14,3 +14,4 @@
 "~/.agents/skills/secvuln-search" = { "mode" = "absent" }
 "~/.agents/skills/coder" = { "mode" = "absent" }
 "~/.agents/skills/mail" = "mail"
+"~/.agents/skills/ticket" = "ticket"
