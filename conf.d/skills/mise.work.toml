@@ -12,5 +12,5 @@
 "~/.agents/skills/jira-work-history" = "~/hashicorp/taiidani-spike/skills/jira-work-history"
 "~/.agents/skills/runner-costs" = "~/hashicorp/taiidani-spike/skills/runner-costs"
 "~/.agents/skills/secvuln-search" = "~/hashicorp/taiidani-spike/skills/secvuln-search"
-"~/.agents/skills/coder" = "coder"
+"~/.agents/skills/coder" = { "mode" = "absent" }
 "~/.agents/skills/mail" = "mail"
