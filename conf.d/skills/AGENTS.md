@@ -5,27 +5,28 @@
 - Never modify (`jj describe`) or rebase (`jj rebase`) a non-empty commit unless specifically told to. Never push (`jj git push`) unless specifically told to.
 - Always include `--no-pager` in `jj` commands to avoid blocking on interactive prompts.
 
-## Coordination via Workspaces
+## Agent Coordination
 
 I like to code alongside you and run my own `jj` commands while you work.
-Use `jj` workspaces (`jj workspace add/list/forget`) to coordinate.
-When I ask you to work on a task that involves code generation, create a new workspace for that task and switch to it.
-When the task is complete, forget and delete the workspace.
+Default to creating new commits within the current `jj` workspace upon the current commit.
+Between messages, I will likely make edits to those commits, and I may rebase or squash them.
+Review the changes I make and incorporate them into the session discussion as appropriate.
 
-The general flow of sessions will be:
+For more structured work, I have defined specific workflow skills for you to follow. These skills follow a defined flow:
 
-1. I prompt you with a task, and you determine that the task involves code generation.
-2. You create a new workspace for the task and switch to it.
-3. You start a new commit in the workspace, starting from the current state of the default workspace.
-3. You generate code in the workspace. 
-4. I review the code and provide feedback. I may modify the code, squash commits, or rebase the workspace before asking you to continue.
-5. You continue generating code in the workspace until I declare the task is complete.
-6. You forget and delete the workspace.
-
-The name of the workspace should be hyphenated and descriptive of the ask being made in the session.
-
-When working within a session workspace, you are free to create new described commits as you work.
-You must not modify or rebase existing non-empty commits created outside the session unless specifically told to.
+```mermaid
+flowchart TD
+  Ticket[ticket] -.-> TicketContents{Ticket Contents}
+  AdHoc[Ad hoc work] --> Research[start-research]
+  TicketContents --> Research
+  AdHoc --> Bug[start-bug]
+  TicketContents --> Bug
+  AdHoc --> Feature[start-feature]
+  TicketContents --> Feature
+  Research --> Finish[finish]
+  Bug --> Finish
+  Feature --> Finish
+```
 
 # Tooling
 
