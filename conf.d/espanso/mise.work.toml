@@ -2,4 +2,4 @@
 "brew-cask:espanso" = "latest"
 
 [dotfiles]
-"~/Library/Application Support/espanso" = { source = "work", type = "symbolic" }
+"~/Library/Application Support/espanso" = { source = "work" }
