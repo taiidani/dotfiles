@@ -1,9 +1,21 @@
 [dotfiles]
 "~/.pi/AGENTS.md" = "AGENTS.md"
 "~/.config/zed/AGENTS.md" = "AGENTS.md"
-"~/.agents/skills/finish" = "finish"
-"~/.agents/skills/mise" = "mise"
-"~/.agents/skills/review" = "review"
-"~/.agents/skills/start-bug" = "start-bug"
-"~/.agents/skills/start-feature" = "start-feature"
-"~/.agents/skills/start-research" = "start-research"
+
+[skills.finish]
+source = "path:finish"
+
+[skills.mise]
+source = "path:mise"
+
+[skills.review]
+source = "path:review"
+
+[skills.start-bug]
+source = "path:start-bug"
+
+[skills.start-feature]
+source = "path:start-feature"
+
+[skills.start-research]
+source = "path:start-research"

@@ -1,5 +1,11 @@
 [settings]
+experimental = true
 env_shell_expand = true
+
+[settings.skills]
+dir = ".agents/skills"
+global_dirs = [".agents/skills"]
+prune = true
 
 [tools]
 awscli = "latest"

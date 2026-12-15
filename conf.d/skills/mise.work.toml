@@ -1,17 +1,5 @@
-# [bootstrap.repos]
-# "~/hashicorp/taiidani-spike" = { url = "https://github.com/hashicorp/taiidani-spike.git" }
+[skills.mail]
+source = "path:mail"
 
-[dotfiles]
-"~/.agents/skills/api-surface" = { "mode" = "absent" }
-"~/.agents/skills/aws-costs" = { "mode" = "absent" }
-"~/.agents/skills/capabilities-breakdown" = { "mode" = "absent" }
-"~/.agents/skills/coverage-analysis" = { "mode" = "absent" }
-"~/.agents/skills/delivery-metrics" = { "mode" = "absent" }
-"~/.agents/skills/hcp-costs" = { "mode" = "absent" }
-"~/.agents/skills/incident-search" = { "mode" = "absent" }
-"~/.agents/skills/jira-work-history" = { "mode" = "absent" }
-"~/.agents/skills/runner-costs" = { "mode" = "absent" }
-"~/.agents/skills/secvuln-search" = { "mode" = "absent" }
-"~/.agents/skills/coder" = { "mode" = "absent" }
-"~/.agents/skills/mail" = "mail"
-"~/.agents/skills/ticket" = "ticket"
+[skills.ticket]
+source = "path:ticket"

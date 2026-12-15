@@ -1,8 +1,30 @@
-[bootstrap.repos]
-"~/.config/mise/conf.d/obsidian/obsidian-skills" = { url = "https://github.com/kepano/obsidian-skills.git", ref = "main" }
+[skills.obsidian]
+source = "path:obsidian"
 
-[dotfiles]
-"~/.agents/skills/obsidian" = "obsidian"
-"~/.agents/skills/obsidian-bases" = "obsidian-skills/plugins/obsidian/skills/obsidian-bases"
-"~/.agents/skills/obsidian-cli" = "obsidian-skills/plugins/obsidian/skills/obsidian-cli"
-"~/.agents/skills/obsidian-markdown" = "obsidian-skills/plugins/obsidian/skills/obsidian-markdown"
+[skills.defuddle]
+source = "github:obsidianmd/obsidian-skills"
+path = "plugins/obsidian/skills/defuddle"
+
+[skills.json-canvas]
+source = "github:obsidianmd/obsidian-skills"
+path = "plugins/obsidian/skills/json-canvas"
+
+[skills.knap]
+source = "github:obsidianmd/obsidian-skills"
+path = "plugins/obsidian/skills/knap"
+
+[skills.obsidian-bases]
+source = "github:obsidianmd/obsidian-skills"
+path = "plugins/obsidian/skills/obsidian-bases"
+
+[skills.obsidian-cli]
+source = "github:obsidianmd/obsidian-skills"
+path = "plugins/obsidian/skills/obsidian-cli"
+
+[skills.obsidian-headless]
+source = "github:obsidianmd/obsidian-skills"
+path = "plugins/obsidian/skills/obsidian-headless"
+
+[skills.obsidian-markdown]
+source = "github:obsidianmd/obsidian-skills"
+path = "plugins/obsidian/skills/obsidian-markdown"

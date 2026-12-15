@@ -1,5 +1,4 @@
 [dotfiles]
-"~/.agents/skills/gh-cli" = "gh-cli"
 "~/.config/git/excludes" = "excludes"
 "~/.gitconfig" = { source = "gitconfig", mode = "template" }
 "~/.zshrc.d/99-github.zsh" = "99-github.zsh"
@@ -9,3 +8,6 @@ github-cli = "latest"
 
 [settings.github]
 credential_command = 'gh auth token --hostname "$MISE_CREDENTIAL_HOST"'
+
+[skills.gh-cli]
+source = "path:gh-cli"
