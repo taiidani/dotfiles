@@ -1,5 +1,5 @@
 [env]
-VAULT_ADDR = "https://terra-vault.tailb9335.ts.net"
+VAULT_ADDR = "https://vault.tailb9335.ts.net"
 
 [tools]
 vault = "latest"
