@@ -1,0 +1,8 @@
+[bootstrap.packages]
+# "brew-cask:orbstack" = "latest"
+"brew:docker" = "latest"
+"brew:docker-buildx" = "latest"
+"brew:docker-compose" = "latest"
+
+[dotfiles]
+"~/.ssh/config/colima" = { line = "Include /Users/rnixon/.colima/ssh_config" }

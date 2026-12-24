@@ -1,4 +1,16 @@
 [bootstrap.packages]
-"pacman:docker" = "latest"
-"pacman:docker-buildx" = "latest"
-"pacman:docker-compose" = "latest"
+"pacman:qemu" = "latest"
+"aur:lima-bin" = "latest"
+"pacman:docker" = { state = "absent" }
+"pacman:docker-buildx" = { state = "absent" }
+"pacman:docker-compose" = { state = "absent" }
+
+[tools]
+"aqua:docker/cli"      = "latest"
+"aqua:docker/buildx"   = "latest"
+"aqua:docker/compose"  = "latest"
+
+[dotfiles]
+"~/.docker/cli-plugins/docker-buildx" = { source = "~/.local/share/mise/installs/aqua-docker-buildx/latest/docker-cli-plugin-docker-buildx", mode = "symlink" }
+"~/.docker/cli-plugins/docker-compose" = { source = "~/.local/share/mise/installs/aqua-docker-compose/latest/docker-cli-plugin-docker-compose", mode = "symlink" }
+"~/.ssh/config/colima" = { line = "Include /home/rnixon/.config/colima/ssh_config" }
