@@ -3,5 +3,5 @@ EDITOR = "nano"
 SSH_AUTH_SOCK = "$HOME/.1password/agent.sock"
 
 [tools]
-node = "25.6.1"
+node = "26.15.1"
 "github:adileo/squirreldisk" = "latest"
