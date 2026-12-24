@@ -1,2 +1,5 @@
 [tools]
-crush = "latest"
+#crush = "latest"
+
+[dotfiles]
+"~/.crush/crush.json" = { mode = "absent" }

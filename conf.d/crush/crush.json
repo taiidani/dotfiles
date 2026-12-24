@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allowed_tools": [
+      "bash",
+      "fetch",
+      "view",
+      "ls",
+      "grep",
+      "edit",
+      "gh",
+      "cat"
+    ]
+  },
+  "options": { "disabled_tools": ["git"] }
+}
