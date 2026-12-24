@@ -24,7 +24,7 @@ zed = "zed"
 bun = "latest"
 envsubst = "latest"
 lima = "latest"
-node = "25.6.1"
+node = "25.9.0"
 # ollama = "latest"
 vault = "latest"
 
