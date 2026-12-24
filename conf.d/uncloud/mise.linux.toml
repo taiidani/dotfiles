@@ -1,5 +1,5 @@
 [dotfiles]
-"~/.config/uncloud/config.yaml" = "config.yaml"
+"~/.config/uncloud/config.yaml" = { mode = "absent" }
 
 [tools]
-"github:psviderski/uncloud" = "latest"
+# "github:psviderski/uncloud" = "latest"
